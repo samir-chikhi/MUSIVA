@@ -1,5 +1,5 @@
 <!-- Domiciliation d'entreprise à Montauban (82) | MUSIVA -->
-> Domiciliation d'entreprises et d'associations au 12 rue du Génie à Montauban, à 200 m de la gare : adresse de siège social, gestion du courrier, salles de réunion et accompagnement aux formalités.
+> Domiciliation d'entreprises et d'associations au 12 rue du Génie à Montauban, à 200 m de la gare. Agrément préfectoral en cours : inscrivez-vous sur la liste d'attente.
 >
 > Page : https://musiva.fr/service-domiciliation.html · mise à jour : 2026-12-07 · version texte pour moteurs IA
 
@@ -7,13 +7,15 @@
 
 Une adresse professionnelle à Montauban, dans un lieu qui vit vraiment — et quelqu'un derrière la boîte aux lettres
 
+**Ouverture sous réserve d'agrément.** La domiciliation d'entreprises exige un agrément du préfet (art. L. 123-11-3 du Code de commerce). La demande de MUSIVA est en cours d'instruction : aucun contrat n'est signé avant son obtention. Inscrivez-vous sur la liste d'attente, vous serez prévenu dès l'ouverture.
+
 ## Une adresse, pas une boîte postale
 
 Domicilier son entreprise chez soi, c'est afficher son adresse personnelle sur un extrait Kbis
 consultable par tout le monde. La confier à une plateforme en ligne, c'est obtenir une adresse
 où personne ne décroche jamais.
 
-MUSIVA domicilie votre société ou votre association au **12 rue du Génie, à 200 mètres
+Dès l'agrément obtenu, MUSIVA domiciliera votre société ou votre association au **12 rue du Génie, à 200 mètres
 de la gare SNCF de Montauban** — dans le tiers-lieu Le Génie, un lieu de
 **300 m²** réellement occupé, où l'on peut vous recevoir, où votre courrier est
 relevé par quelqu'un que vous connaissez, et où vous disposez de salles pour tenir une
@@ -67,8 +69,8 @@ Trop d'associations sont domiciliées chez leur président — et doivent tout r
 
 Vous ouvrez une activité en Tarn-et-Garonne sans vouloir engager un bail commercial tant que le marché n'est pas confirmé.
 
-## Besoin d'une Adresse Professionnelle ?
+## Être prévenu à l'ouverture ?
 
-Parlons de votre situation et de la formule qui vous convient
+Laissez vos coordonnées : vous serez contacté dès l'obtention de l'agrément préfectoral.
 
-[Contactez-moi](contact.html)
+[Rejoindre la liste d'attente](contact.html)

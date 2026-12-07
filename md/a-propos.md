@@ -174,8 +174,7 @@ d'être réactifs et de proposer des solutions adaptées aux réalités territor
 
 ### Innovation & Qualité
 
-Nous combinons méthodes éprouvées et approches innovantes. En cours de certification Qualiopi, nous nous
-engageons dans une démarche d'amélioration continue. Notre objectif : vous apporter les
+Nous combinons méthodes éprouvées et approches innovantes. Certifiés Qualiopi, nous restons engagés dans une démarche d'amélioration continue. Notre objectif : vous apporter les
 meilleurs outils et pratiques pour renforcer votre efficacité et votre impact.
 
 ## Travaillons Ensemble

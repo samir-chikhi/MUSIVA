@@ -10,7 +10,7 @@ Direction opérationnelle temporaire pour piloter vos transformations et gérer 
 ## Expert Opérationnel à Votre Service
 
 Fort de **27 ans d'expérience en direction** (DGS de collectivité avec budget 4,2M€
-et 55 agents, directeur de structures ESS jusqu'à 1,1M€), j'interviens comme **manager de
+et 72 agents CCAS inclus, directeur de structures ESS jusqu'à 1,1M€), j'interviens comme **manager de
 transition** pour assurer la continuité opérationnelle et piloter vos projets stratégiques.
 
 Mon expertise couvre la **direction générale** de collectivités territoriales et

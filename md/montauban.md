@@ -17,7 +17,7 @@ Le Génie, 12 rue du Génie : 300 m², 12 espaces modulables, accessibles PMR, �
 
 Adresse commerciale pour votre immatriculation, réception et gestion du courrier, accès aux salles pour vos rendez-vous et assemblées générales.
 
-Sur devisformules mensuelles
+Liste d'attenteagrément préfectoral en cours
 
 ### Coworking à la carte
 
@@ -43,7 +43,7 @@ Espace fermé pour une personne ou une petite équipe, au mois, avec accès à l
 
 Sur devisselon le projet
 
-**Combien de temps ?** Une domiciliation se met en place en 24 à 72 heures une fois le dossier complet. Une visite du lieu se cale dans la semaine — venez voir avant de décider.
+**Combien de temps ?** La domiciliation ouvrira dès l'obtention de l'agrément préfectoral, en cours : inscrivez-vous sur la liste d'attente. Une visite du lieu se cale dans la semaine — venez voir avant de décider.
 
 ## Pourquoi ça change quelque chose
 
