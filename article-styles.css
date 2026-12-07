@@ -116,3 +116,6 @@
     .art-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
     .art-table th, .art-table td { padding: .6rem .7rem; }
 }
+/* Liens contextuels en fin d'article (maillage interne) */
+.art-links { margin: 2rem 0 1rem; padding: 1.1rem 1.4rem; border-left: 4px solid var(--accent-color); background: var(--bg-light); border-radius: 0 8px 8px 0; line-height: 1.7; color: var(--text-dark); }
+.art-links a { color: var(--primary-color); font-weight: 600; }

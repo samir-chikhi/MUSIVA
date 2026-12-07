@@ -28,7 +28,12 @@ styles.css               Feuille principale (charte MUSIVA)
 service-styles.css       Styles propres aux pages service
 script.js                Slider, menu mobile, FAQ, compteurs
 images/                  Logo, emblème, favicons, portrait
-CNAME · robots.txt · sitemap.xml
+CNAME · robots.txt · sitemap.xml · llms.txt
+md/                      Miroirs texte des pages (générés, ne pas éditer)
+generate_seo.py          Génère sitemap.xml, llms.txt et md/ (lancé par GitHub Actions)
+.github/workflows/seo.yml  SEO automatique à chaque push + tous les jours
+_seo/                    Dossier de travail SEO (non publié) : journal, contexte, rapports
+CLAUDE.md                Consignes pour Claude (déploiement, SEO, points de vigilance)
 ```
 
 ## Charte graphique

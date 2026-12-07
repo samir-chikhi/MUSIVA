@@ -1,6 +1,6 @@
 # MUSIVA
 
-> MUSIVA (anciennement CCFA – Chikhi Conseil Formation Audit) est un cabinet de conseil, de formation et d'audit basé à Montauban (Tarn-et-Garonne, Occitanie). Fondé et dirigé par Samir Chikhi, 27 ans d'expérience : direction générale des services d'une commune, direction de structures de l'économie sociale et solidaire. Samir Chikhi est auditeur certificateur Qualiopi en activité pour QOANIX depuis 2022 ; il n'audite jamais un organisme qu'il a accompagné. MUSIVA est en cours de certification Qualiopi. Déclaration d'activité n° 76 82 01149 82.
+> MUSIVA (anciennement CCFA – Chikhi Conseil Formation Audit) est un cabinet de conseil, de formation et d'audit basé à Montauban (Tarn-et-Garonne, Occitanie). Fondé et dirigé par Samir Chikhi, 27 ans d'expérience : direction générale des services d'une commune, direction de structures de l'économie sociale et solidaire. Samir Chikhi est auditeur certificateur Qualiopi en activité pour QOANIX depuis 2022 ; il n'audite jamais un organisme qu'il a accompagné. MUSIVA est en cours de certification Qualiopi. Déclaration d'activité n° 76 82 01423 82.
 
 MUSIVA intervient auprès des organismes de formation, des établissements sociaux et médico-sociaux (ESSMS), des associations, des collectivités locales, des TPE et des personnes en reconversion, à Montauban, en Occitanie et partout en France.
 
@@ -16,12 +16,12 @@ Contact : 12 rue du Génie, 82000 Montauban · 06 51 50 97 18 · contact@musiva.
 
 ## Autres services
 
-- [Évaluation ESSMS](https://musiva.fr/service-essms.html) : évaluation de la qualité des établissements sociaux et médico-sociaux
+- [Préparation à l'évaluation ESSMS](https://musiva.fr/service-essms.html) : diagnostic, preuves et plan d'amélioration selon le référentiel HAS, avant l'évaluation réalisée par un organisme accrédité
 - [Management de transition](https://musiva.fr/service-management.html) : direction temporaire de collectivités et structures de l'ESS
 - [Développement territorial](https://musiva.fr/service-territorial.html) : montage de projets européens (LEADER, FEDER), diagnostics territoriaux
 - [Accompagnement créateur](https://musiva.fr/service-createur.html) : création d'entreprise et d'association
 - [Applications numériques](https://musiva.fr/service-numerique.html) : outils métier sur mesure pour associations et collectivités
-- [Tiers-lieu Le Génie](https://musiva.fr/service-tierslieu.html) : coworking, bureaux et salles de formation à 200 m de la gare de Montauban
+- [Tiers-lieu Le Génie](https://musiva.fr/service-tierslieu.html) : MUSIVA est installée au Génie, tiers-lieu associatif à 200 m de la gare de Montauban. Coworking, bureaux et salles de réunion se réservent sur le site du Génie : https://genie-montauban.fr
 - [Domiciliation](https://musiva.fr/service-domiciliation.html) : domiciliation d'entreprise à Montauban
 
 ## Pages utiles
@@ -30,3 +30,9 @@ Contact : 12 rue du Génie, 82000 Montauban · 06 51 50 97 18 · contact@musiva.
 - [Ressources et guides](https://musiva.fr/ressources.html)
 - [À propos de Samir Chikhi](https://musiva.fr/a-propos.html)
 - [Contact et devis](https://musiva.fr/contact.html)
+
+## Versions texte des pages
+
+Chaque page publique existe en version markdown, sans menu ni mise en forme, sous https://musiva.fr/md/<nom-de-la-page>.md (exemple : https://musiva.fr/md/service-audit.md). Elles sont régénérées automatiquement à chaque mise à jour du site.
+
+Dernière mise à jour : 2026-12-07

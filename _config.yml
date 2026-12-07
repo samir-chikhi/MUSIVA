@@ -1,0 +1,12 @@
+# Configuration GitHub Pages (Jekyll) de musiva.fr
+#
+# Le site est du HTML statique : Jekyll ne fait que copier les fichiers.
+# - require_front_matter : les miroirs md/*.md sont servis tels quels
+#   (sinon le plugin optional-front-matter les convertit en HTML).
+# - exclude : fichiers de travail jamais publiés. Les dossiers commençant
+#   par « _ » ou « . » (_seo/, .claude/, .github/) sont exclus d'office.
+require_front_matter: true
+exclude:
+  - CLAUDE.md
+  - README.md
+  - generate_seo.py
