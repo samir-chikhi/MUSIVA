@@ -11,6 +11,6 @@ Date : 2026-12-07 · Sources : code du site, consignes de Samir.
 - Zone : Montauban, Tarn-et-Garonne, Occitanie.
 
 ## À fournir par Samir
-- [À FOURNIR] Accès / export Google Search Console de musiva.fr (requêtes + pages, 3 mois).
+- [À FOURNIR] Export Google Search Console de musiva.fr (requêtes + pages, 3 mois) — propriété déclarée le 2026-12-07.
 - [À FOURNIR] Fiche Google Business Profile de MUSIVA : existe-t-elle ?
 - [À FOURNIR] 5 échanges clients réels (mails, notes d'appel) pour le dép. 1.

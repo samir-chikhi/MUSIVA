@@ -12,3 +12,6 @@ Une ligne par modification en ligne. C'est la base du verdict à 90 jours (dép.
 | 2026-12-07 | index, service-audit, service-ingenierie, service-bilan, service-essms, collectivites, service-management, service-territorial | requêtes de chaque page | FAQ visible (details/summary) + JSON-LD FAQPage, réponses tirées des contenus existants | 4, 9 | 2027-03-07 |
 | 2026-12-07 | montauban, service-tierslieu, llms.txt | coworking montauban → genie-montauban.fr | Fin de la cannibalisation : coworking/bureaux/salles renvoient vers le Génie ; montauban.html recentrée domiciliation + création ; service-tierslieu recentrée « créer un tiers-lieu » | 3, 5 | 2027-03-07 |
 | 2026-12-07 | 8 articles | ancres exactes des pages service | Paragraphe de liens contextuels (3 liens par article) vers services, hubs et Génie | 6 | 2027-03-07 |
+| 2026-12-07 | service-domiciliation, montauban, contact, llms.txt | — (conformité) | Domiciliation : agrément préfectoral en cours → page en liste d'attente, plus de vente ferme ni de délai de mise en place | 4 | — |
+| 2026-12-07 | llms.txt, a-propos | — (confiance) | MUSIVA certifiée Qualiopi (remplace « en cours de certification ») | 9 | — |
+| 2026-12-07 | service-management | — (confiance) | DGS : 72 agents CCAS inclus (au lieu de 55), aligné sur les autres pages | 4 | — |
