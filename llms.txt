@@ -35,4 +35,4 @@ Contact : 12 rue du Génie, 82000 Montauban · 06 51 50 97 18 · contact@musiva.
 
 Chaque page publique existe en version markdown, sans menu ni mise en forme, sous https://musiva.fr/md/<nom-de-la-page>.md (exemple : https://musiva.fr/md/service-audit.md). Elles sont régénérées automatiquement à chaque mise à jour du site.
 
-Dernière mise à jour : 2026-12-09
+Dernière mise à jour : 2026-12-10
